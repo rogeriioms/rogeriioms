@@ -69,4 +69,4 @@ Bachelor's Degree in Software Engineering — In progress
 
 I'm open to internship opportunities, technical discussions, and collaborative software projects.
 
-- **LinkedIn:** [Rogério Monteiro](https://www.linkedin.com/in/rogerio-monteiro-622649289/)
+- **LinkedIn:** [Rogério Monteiro]()
